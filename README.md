@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 # AI Consulting Playbook - Interactive Learning Platform
 
 ## Project Overview
