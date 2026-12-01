@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-playbook — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-playbook/)
 
 # AI Consulting Playbook - Interactive Learning Platform
 
@@ -6,14 +6,14 @@
 - **Name**: AI Consulting Playbook
 - **Goal**: Transform 14 chapters of AI consulting wisdom into an immersive, interactive learning experience
 - **Features**: 
-  - ðŸ“š 14 comprehensive chapters with structured learning paths
-  - ðŸŽ¯ Interactive exercises and quizzes
-  - ðŸ“Š Progress tracking with gamification
-  - ðŸ¤– AI Coach virtual mentor
-  - ðŸ“ Note-taking and reflection tools
-  - ðŸ† Achievement system with points and badges
-  - ðŸ“± Responsive design with focus mode
-  - ðŸ’¾ Local storage for progress persistence
+  - 📚 14 comprehensive chapters with structured learning paths
+  - 🎯 Interactive exercises and quizzes
+  - 📊 Progress tracking with gamification
+  - 🤖 AI Coach virtual mentor
+  - 📝 Note-taking and reflection tools
+  - 🏆 Achievement system with points and badges
+  - 📱 Responsive design with focus mode
+  - 💾 Local storage for progress persistence
 
 ## URLs
 - **Live Application**: https://3000-ipxioi0x16zdyte00malr-d0b9e1e2.sandbox.novita.ai/
@@ -21,13 +21,13 @@
 
 ## Core Features
 
-### ðŸ“– Chapter Navigation System
+### 📖 Chapter Navigation System
 - **14 Learning Modules**: Each chapter from the AI Consulting Playbook is transformed into an interactive module
 - **Progressive Unlocking**: Chapters unlock sequentially to ensure foundational knowledge
 - **Multi-Section Content**: Each chapter divided into digestible sections
 - **Key Takeaways**: Clear learning objectives for each module
 
-### ðŸŽ® Interactive Learning Components
+### 🎮 Interactive Learning Components
 
 #### Exercises (3 Types)
 1. **Assessment Exercises**: Practice evaluating clients using frameworks
@@ -43,7 +43,7 @@
 - Thought-provoking questions to internalize concepts
 - Personal application scenarios
 
-### ðŸ“Š Progress & Gamification
+### 📊 Progress & Gamification
 
 #### Progress Tracking
 - Overall course completion percentage
@@ -60,13 +60,13 @@
   - Master Consultant (2000+ points)
 - **Learning Streaks**: Track consecutive days of learning
 
-### ðŸ¤– AI Coach Virtual Mentor
+### 🤖 AI Coach Virtual Mentor
 - **Context-Aware Guidance**: Provides chapter-specific tips
 - **Quick Actions**: Pre-formatted help questions
 - **Encouragement System**: Motivational messages based on progress
 - **24/7 Availability**: Always-on assistant in the corner
 
-### ðŸŽ¯ Smart Features
+### 🎯 Smart Features
 
 #### Focus Mode
 - Distraction-free reading environment
@@ -151,11 +151,11 @@
 
 ## Deployment
 - **Platform**: Local development server
-- **Status**: âœ… Active
+- **Status**: ✅ Active
 - **Tech Stack**: React + Vite + Tailwind CSS
 - **Last Updated**: November 2024
 
-## Currently Completed Features âœ…
+## Currently Completed Features ✅
 - Full 14-chapter content structure with data model
 - **Rich text content system** with markdown-style formatting
 - **Chapter 1 complete** with full extracted content (6 detailed sections)
@@ -171,7 +171,7 @@
 - Note-taking capability per chapter
 - **Content formatting**: Bold, italic, headers, lists, callouts, checklists
 
-## Features Not Yet Implemented ðŸš§
+## Features Not Yet Implemented 🚧
 - **Full content for Chapters 2-14** (structure ready, needs DOCX extraction)
 - PDF export functionality
 - Keyboard shortcuts
@@ -184,7 +184,7 @@
 - Mobile app version
 - Collaborative learning features
 
-## Recommended Next Steps ðŸ“‹
+## Recommended Next Steps 📋
 1. **Complete Chapter Content**: Extract and format full content for Chapters 2-14 (see `CONTENT_UPDATE_GUIDE.md`)
 2. **Content Enhancement**: Add tables, diagrams, and visual elements from original documents
 3. **Backend Integration**: Build API for user accounts and cloud progress sync
@@ -244,7 +244,4 @@ Proprietary - All rights reserved
 
 ---
 
-**Built with â¤ï¸ for AI Consultants**
----
-
-Projeto  - ARCKHÉe
+**Built with ❤️ for AI Consultants**
